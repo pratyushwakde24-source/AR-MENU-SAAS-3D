@@ -3,7 +3,14 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { UtensilsCrossed, Mail, Lock, User, Store, ChevronRight } from 'lucide-react';
+import { 
+  UtensilsCrossed, 
+  Mail, 
+  Lock, 
+  User, 
+  Store, 
+  ChevronRight 
+} from 'lucide-react';
 
 export default function SignupPage() {
   const [step, setStep] = useState(1);

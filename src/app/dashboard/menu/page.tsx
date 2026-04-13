@@ -11,7 +11,8 @@ import {
   Eye, 
   Box,
   Image as ImageIcon,
-  Filter
+  Filter,
+  UtensilsCrossed
 } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import Image from 'next/image';

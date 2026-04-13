@@ -3,7 +3,13 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { UtensilsCrossed, Mail, Lock, ChevronRight, Github } from 'lucide-react';
+import { 
+  UtensilsCrossed, 
+  Mail, 
+  Lock, 
+  ChevronRight, 
+  Github 
+} from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export default function LoginPage() {
